@@ -28,10 +28,11 @@ It is believed [[Brugrove - City of the Iron Guard|Brugrove]]'s parent location 
 
 ## Districts
 
-| Name                        | Description |
-| --------------------------- | ----------- |
-| [[Scholar's Farthing]]      | ...         |
-| [[Greater Lion's District]] |             |
+| Name                        | Description        |
+| --------------------------- | ------------------ |
+| [[Scholar's Farthing]]      | Schooling district |
+| [[Greater Lion's District]] | Games District     |
+|                             |                    |
 
 ## Map
 ![[Brugrove City Map.png]]

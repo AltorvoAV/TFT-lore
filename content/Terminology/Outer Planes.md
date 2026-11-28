@@ -11,6 +11,7 @@ The term refers to the placement of the planes being the outermost concentric sp
 
 These 17 are:
 - [[Acheron]] 
+- [[Arborea]]
 - [[Arcadia]] 
 - [[Outlands]] (Concordant Opposition)
 - [[Elysium]] 

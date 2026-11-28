@@ -15,7 +15,7 @@ Brief info on the [[Entities/Gods/Gods|Gods]], based off info gathered by the pa
 | [[Bane]]               | Black Hand                      | Tyranny                           | Human                       | LE   | [[Quasi-Deity]]               | Y   | -                                       | -                  |
 | [[Bhaal]]              | Skull w/ 5 drops of blood       | Murder                            | Human                       | NE   | [[Quasi-Deity]]               | Y   | -                                       | -                  |
 | [[Bahamut]]            | Dragon head profile             | Life, War, Justice                | [[Dragonkind\|True Dragon]] | LG   | [[Lesser Deity]]              | Y   | -                                       | -                  |
-| [[Corellon Larethian]] | -                               | -                                 | [[Elvenkind\|Elf]]          | -    | -                             | Y   | -                                       | -                  |
+| [[Corellon Larethian]] | -                               | Elf god of Art and Magic          | [[Elvenkind\|Elf]]          | CG   | [[Greater Deity]]             | Y   | [[Arborea]]                             | -                  |
 | [[Ehlonna]]            | -                               | Hunt & Fortune                    | -                           | -    | [[Lesser Deity]]              | N   | [[Beastlands]]                          | [[Feywild]]        |
 | [[Garl Glittergold]]   | Gold Nugget                     | Luck, Fortune, Money              | Gnome                       | LG   | [[Quasi-Deity]]               | N   | -                                       | -                  |
 | [[Gruumsh]]            | -                               | -                                 | -                           | -    | -                             | -   | -                                       | -                  |
@@ -39,17 +39,17 @@ Brief info on the [[Entities/Gods/Gods|Gods]], based off info gathered by the pa
 ## Powerful Beings
 Individuals who were not quite given the title of Godhood, yet possess power on-par with [[Lesser Deity|Lesser-Deities]], [[Quasi-Deity|Quasi-Deities]], [[Archfey]], or [[Archfiends]]. Often these are [[Aasimar|Aasimars]], Liches, or other significant beings. It takes great power to contest that of a God.
 
-| Name                                   | Symbol                     | Race        | Power                                         | Plane              | Dead?                         |
-| -------------------------------------- | -------------------------- | ----------- | --------------------------------------------- | ------------------ | ----------------------------- |
-| [[Lucifer Morningstar]]                | -                          | [[Aasimar]] | [[Lesser Deity]]                              | Unknown            | A states between death & life |
-| [[Dr Zagak Iscara]]                    | Chain                      | Undead      | [[Quasi-Deity]]                               | Unknown            | Unknown                       |
-| [[Drachen Lokeriyan]]                  | -                          | [[Aasimar]] | [[Quasi-Deity]]                               | [[Material Plane]] | N (but he did)                |
-| [[Raven Queen\|The First Elven Queen]] | Kingfisher head in profile | Elf/Eladrin | [[Quasi-Deity]]                               | Unknown            | Kinda                         |
-| [[Titania, Queen of the Fairies]]      | -                          | Fairy       | [[Archfey]]                                   | [[Feywild]]        | N                             |
-| [[Oberon, King of the Fairies]]        | -                          | Fairy       | [[Archfey]]                                   | [[Feywild]]        | N                             |
-| [[Lolth]]                              | -                          | -           | [[Elvenkind\|Original Elf]] / [[Quasi-Deity]] | [[The Abyss]]      | -                             |
-| [[Asmodeus]]                           | -                          | -           | [[Archfiends]]                                | [[Nine Hells]]     | -                             |
-| More when discovered...                |                            |             |                                               |                    |                               |
+| Name                                   | Symbol                     | Race                        | Power            | Plane              | Dead?                         |
+| -------------------------------------- | -------------------------- | --------------------------- | ---------------- | ------------------ | ----------------------------- |
+| [[Lucifer Morningstar]]                | -                          | [[Aasimar]]                 | [[Lesser Deity]] | Unknown            | A states between death & life |
+| [[Dr Zagak Iscara]]                    | Chain                      | Undead                      | [[Quasi-Deity]]  | Unknown            | Unknown                       |
+| [[Drachen Lokeriyan]]                  | -                          | [[Aasimar]]                 | [[Quasi-Deity]]  | [[Material Plane]] | N (but he did)                |
+| [[Raven Queen\|The First Elven Queen]] | Kingfisher head in profile | [[Elvenkind\|Original Elf]] | [[Quasi-Deity]]  | Unknown            | Kinda                         |
+| [[Titania, Queen of the Fairies]]      | -                          | Fairy                       | [[Archfey]]      | [[Feywild]]        | N                             |
+| [[Oberon, King of the Fairies]]        | -                          | Fairy                       | [[Archfey]]      | [[Feywild]]        | N                             |
+| [[Lolth]]                              | Spider                     | [[Elvenkind\|Original Elf]] | [[Quasi-Deity]]  | [[The Abyss]]      | N                             |
+| [[Asmodeus]]                           | -                          | -                           | [[Archfiends]]   | [[Nine Hells]]     | -                             |
+| More when discovered...                |                            |                             |                  |                    |                               |
 
 ## Races
 - [[Primordial]]

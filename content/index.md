@@ -18,6 +18,8 @@ This site aims to cover all *public* info about The Forgotten Tomb lore. This pa
 [[Nyropa]] is alive with consequence. Gods fall. Kings lie. Friends betray. Shadows scheme. Silence watches.
 The question is not whether Nyropa will break you. The question is, what will you be when it does?
 
+An existence in which nobody has the complete truth, power is rarely what it appears to be, history is written by those who survive it, and even the gods are capable of being manipulated by forces they cannot comprehend.
+
 ---
 # Links to Pages
 - Tables Rules
